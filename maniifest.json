@@ -1,0 +1,17 @@
+{
+  "name": "جسر التواصل",
+  "short_name": "جسر",
+  "description": "منصة ذكية لتمكين الصم في الأماكن العامة",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#2c1e14",
+  "theme_color": "#d4af37",
+  "icons": [
+    {
+      "src": "jisr-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
